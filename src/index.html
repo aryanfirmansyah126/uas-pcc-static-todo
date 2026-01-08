@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>UAS PCC - Notes App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>🗒️ Notes</h1>
+    <p class="subtitle">
+      Gunakan tanda <b>-</b> untuk checklist.<br>
+      Contoh: <i>- belajar docker</i>
+    </p>
+
+    <input type="text" id="noteTitle" placeholder="Judul catatan">
+
+    <textarea id="noteContent" placeholder="Isi catatan atau checklist..."></textarea>
+
+    <button class="add-btn" onclick="addNote()">Tambah Catatan</button>
+
+    <div id="notesList" class="notes-list"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
